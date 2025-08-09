@@ -1,0 +1,19 @@
+{
+    "name": "RAPID88",
+    "short_name": "RAPID88",
+    "icons": [
+      {
+        "src": "/assets/img/logo/app_icon/192x192.png",
+        "sizes": "192x192",
+        "type": "image/png"
+      },
+      {
+        "src": "/assets/img/logo/app_icon/512x512.png",
+        "sizes": "512x512",
+        "type": "image/png"
+      }
+    ],
+    "theme_color": "#0047BA",
+    "background_color": "#0047BA",
+    "display": "standalone"
+  }
